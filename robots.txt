@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://storagebailiffhoist.github.io/mk8-online-performance-patch-frame-skipping-o/sitemap.xml
